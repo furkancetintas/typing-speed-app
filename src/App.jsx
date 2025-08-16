@@ -20,6 +20,18 @@ function App() {
         <Form nodeRef={nodeRef} />
         {typingStatus === 'idle' && <ResultCard />}
       </div>
+      <footer>
+        <h6 className="text-center p-16 text-slate-600">
+          <a
+            className="font-bold"
+            href="https://furkancetintas.netlify.app/"
+            target="_blank"
+          >
+            Furkan Enes Çetintaş
+          </a>{' '}
+          tarafından kodlanmıştır!
+        </h6>
+      </footer>
     </>
   );
 }
