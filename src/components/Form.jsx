@@ -129,6 +129,7 @@ function Form({ nodeRef }) {
       <div className="flex h-12 bg-sky-300/70 p-1 rounded-sm w-full">
         <input
           value={text}
+          placeholder="Yazmaya başla.."
           onChange={handleInputChange}
           type="text"
           className="rounded-sm p-2 w-full border outline-none mr-2"
